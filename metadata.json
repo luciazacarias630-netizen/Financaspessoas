@@ -1,0 +1,6 @@
+{
+  "name": "Finanças Pessoais",
+  "description": "Sistema de gestão financeira pessoal completo com controle de receitas, despesas, orçamentos por categoria, metas de economia e assistente IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
